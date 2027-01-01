@@ -1,0 +1,70 @@
+/* Pluggable Theme Layer for The Workshop Front Door (sethhyatt8.github.io)
+   Swap the site's visual identity permanently by changing <html data-theme="..."> in index.html
+   or replacing this token sheet with the final selected prototype stylesheet (A-G). */
+
+:root, [data-theme="neutral-light"] {
+  --bg: #f8fafc; --surface: #ffffff; --surface2: #f1f5f9;
+  --text: #0f172a; --muted: #475569; --border: #e2e8f0;
+  --accent: #2563eb; --accent-ink: #ffffff; --radius: 12px;
+  --font-display: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bg-pattern: none;
+}
+
+[data-theme="neutral-dark"] {
+  --bg: #0b0f17; --surface: #131a26; --surface2: #1a2333;
+  --text: #f1f5f9; --muted: #94a3b8; --border: #253147;
+  --accent: #38bdf8; --accent-ink: #041521; --radius: 12px;
+}
+
+/* Drop-in presets aligned with Prototypes A-G */
+[data-theme="a-minimalist"] {
+  --bg: #fafaf8; --surface: #ffffff; --surface2: #f4f2ec;
+  --text: #141413; --muted: #6b6a65; --border: #e6e4de;
+  --accent: #141413; --accent-ink: #fafaf8; --radius: 2px;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+[data-theme="b-engineering"] {
+  --bg: #080c12; --surface: #0e141e; --surface2: #131c29;
+  --text: #e2ecf8; --muted: #7c90a8; --border: #1e2d40;
+  --accent: #22d3ee; --accent-ink: #04151c; --radius: 4px;
+  --font-display: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bg-pattern: radial-gradient(rgba(34,211,238,.08) 1px, transparent 1px);
+}
+
+[data-theme="c-workbench"] {
+  --bg: #f4efe6; --surface: #fdfaf4; --surface2: #ece4d6;
+  --text: #27201a; --muted: #706254; --border: #dfd3c0;
+  --accent: #b85c38; --accent-ink: #fffaf5; --radius: 10px;
+  --font-display: "Palatino Linotype", Georgia, serif;
+}
+
+[data-theme="d-museum"] {
+  --bg: #f7f9fc; --surface: #ffffff; --surface2: #eef6f6;
+  --text: #101828; --muted: #475467; --border: #d8e2ee;
+  --accent: #0f766e; --accent-ink: #ffffff; --radius: 16px;
+  --font-display: "Trebuchet MS", "Avenir Next", sans-serif;
+}
+
+[data-theme="e-cinematic"] {
+  --bg: #090a0d; --surface: #14161c; --surface2: #1b1e27;
+  --text: #f5f7fa; --muted: #9ca3af; --border: rgba(255,255,255,.12);
+  --accent: #e11d48; --accent-ink: #ffffff; --radius: 10px;
+  --font-display: Georgia, serif;
+}
+
+[data-theme="f-os"] {
+  --bg: #0c111b; --surface: rgba(23,31,46,.88); --surface2: rgba(30,41,59,.8);
+  --text: #f1f5f9; --muted: #94a3b8; --border: rgba(148,163,184,.2);
+  --accent: #38bdf8; --accent-ink: #071926; --radius: 18px;
+}
+
+[data-theme="g-blueprint"] {
+  --bg: #081326; --surface: #0e1e38; --surface2: #142a4d;
+  --text: #e6f0ff; --muted: #88a6cf; --border: rgba(125,180,255,.24);
+  --accent: #38bdf8; --accent-ink: #041324; --radius: 10px;
+  --font-display: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bg-pattern: linear-gradient(rgba(56,189,248,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(56,189,248,.07) 1px, transparent 1px);
+}
