@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 301 44" width="301" height="44" role="img" aria-label="The Workshop">
-  <title>The Workshop</title>
-  <text x="0" y="30" font-family="&quot;Palatino Linotype&quot;, Georgia, serif" font-size="30" font-weight="700" letter-spacing="3" fill="#27201a">THE WORKSHOP</text>
-  <rect x="0" y="38" width="110" height="3" rx="1.5" fill="#b85c38"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 44" width="256" height="44" role="img" aria-label="The Campus">
+  <title>The Campus</title>
+  <text x="0" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700" letter-spacing="3" fill="#e2ecf8">THE CAMPUS</text>
+  <rect x="0" y="38" width="110" height="3" rx="1.5" fill="#38bdf8"/>
 </svg>
