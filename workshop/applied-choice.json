@@ -1,0 +1,23 @@
+{
+  "identity": "the-workshop",
+  "mixMatch": {
+    "detail": "c",
+    "discovery": "c",
+    "home": "c",
+    "nav": "c",
+    "palette": "c"
+  },
+  "mode": "light",
+  "name": "The Workshop",
+  "palette": "linen",
+  "palettePrototype": "c",
+  "prototype": "c",
+  "resolvedBy": {
+    "identity": "explicit",
+    "mode": "explicit",
+    "name": "explicit",
+    "palette": "explicit",
+    "prototype": "explicit"
+  },
+  "schema": "workshop-choice/1"
+}
