@@ -1,17 +1,17 @@
 {
-  "identity": "the-workshop",
+  "identity": "the-campus",
   "mixMatch": {
-    "detail": "c",
-    "discovery": "c",
-    "home": "c",
-    "nav": "c",
-    "palette": "c"
+    "detail": "a",
+    "discovery": "f",
+    "home": "g",
+    "nav": "b",
+    "palette": "b"
   },
-  "mode": "light",
-  "name": "The Workshop",
-  "palette": "linen",
-  "palettePrototype": "c",
-  "prototype": "c",
+  "mode": "dark",
+  "name": "The Campus",
+  "palette": "cyan",
+  "palettePrototype": "b",
+  "prototype": "g",
   "resolvedBy": {
     "identity": "explicit",
     "mode": "explicit",

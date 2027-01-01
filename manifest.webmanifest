@@ -1,12 +1,12 @@
 {
-  "name": "Seth Hyatt — The Workshop",
-  "short_name": "The Workshop",
+  "name": "Seth Hyatt — The Campus",
+  "short_name": "The Campus",
   "description": "Seth Hyatt's projects: everyday apps, games, robotics, fabrication, and VR.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4efe6",
-  "theme_color": "#f4efe6",
+  "background_color": "#080c12",
+  "theme_color": "#080c12",
   "icons": [
     {
       "src": "./workshop/brand/favicon.svg",
